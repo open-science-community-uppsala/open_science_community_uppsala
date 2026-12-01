@@ -2,6 +2,28 @@
 
 <!-- markdownlint-disable MD013 --><!-- easy copy-pasting over 80 characters here -->
 
+## 2026-12-01
+
+<oscu@freelists.org>
+
+December OSCU monthly newsletter
+
+Dear Open Science Community Uppsala email list member,
+
+This is the monthly, short, OSCU newsletter.
+
+There is no event in December. If you know someone that would enjoy speaking at our group, please let us know :-)
+
+Open Science events in Uppsala next months:
+
+- 2027-01-15: Empty slot
+- 2027-02-12: Empty slot
+- 2027-03-12: Moa Mårtsensson, her ideas/experience/reflection on https://aspredicted.org/
+
+Hope to see you at our events at Carolina Rediviva! Get in touch if you have ideas for future talks! As always, more info at the OSCU website at <https://bit.ly/osc_uppsala>.
+
+Cheers, the OSCU team
+
 ## 2026-11-01
 
 <oscu@freelists.org>
